@@ -9,6 +9,8 @@ permissions:
   id-token: write
 jobs:
   gas:
+    # 暫時停用:補齊 Secrets 後,刪除下一行即可啟用
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
